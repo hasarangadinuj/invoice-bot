@@ -1,0 +1,4 @@
+invoice_number,invoice_date,vendor,total,source_file
+INV-2026-1045,2026-06-12,Ceylon Hardware Traders (Pvt) Ltd,63484.0,sample_invoice_1.pdf
+BW-77213,2026-07-03,Brightline Web Services LLC,62.05,sample_invoice_2.pdf
+NOS-0388,2026-02-08,Nordic Office Supplies AB,387.5,sample_invoice_3.pdf
